@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta basics -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Beder International Schools — We learn today, we lead tomorrow." />
+
+  <title>Beder International Schools</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Favicons (optional, can be updated) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><text y=%2217%22 font-size=%2218%22>📘</text></svg>">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicons (optional, can be updated) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><text y=%2217%22 font-size=%2218%22>📘</text></svg>">
+</head>
+<body>
+   
+  
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <img src="images/logo.jpg" alt="" class="brand-logo" />
+            <h1 class="logo">BEDER INTERNATIONAL SCHOOLS </h1>
+            <h4 class="logo"> </h4>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="logout.html">Logout</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+
+   <!-- Hero section -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <h1 id="hero-title">We learn today we lead tomorrow.</h1>
+        <source video="images/h.mp4" media="(min-width: 768px)" type="video/mp4">
+        <p class="hero-sub">A global community of learners shaping the future with curiosity, courage, and character.</p>
+        <a class="btn btn-accent" href="#about">Learn More</a>
+      </div>
+    </section>
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook-Style Social Feed</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+</head>
+<body>
+    <!-- Floating Create Post Button -->
+    <button class="floating-btn" id="createPostBtn">
+        <i class="fas fa-plus"></i> Create Post
+    </button>
+
+    <!-- Create Post Modal -->
+    <div class="modal" id="postModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create Post</h2>
+                <span class="close-btn">&times;</span>
+            </div>
+            <textarea id="postText" placeholder="What's on your mind?" rows="5"></textarea>
+            
+            <div class="media-options">
+                <label class="media-upload-label">
+                    <i class="fas fa-image"></i> Photo/Video
+                    <input type="file" id="mediaFile" accept="image/*,video/*" style="display: none;">
+                </label>
+                <button id="addUrlBtn"><i class="fas fa-link"></i> Add URL</button>
+            </div>
+            
+            <div id="urlInputContainer" style="display: none;">
+                <input type="text" id="mediaUrl" placeholder="Paste image or video URL">
+            </div>
+            
+            <div class="file-preview" id="filePreview"></div>
+            
+            <div class="upload-progress" id="uploadProgress">
+                <div class="upload-progress-bar" id="uploadProgressBar"></div>
+            </div>
+            
+            <button class="post-submit-btn" id="postSubmitBtn">Post</button>
+        </div>
+    </div>
+
+    <!-- Edit Post Modal -->
+    <div class="modal" id="editModal">
+        <div class="edit-modal-content">
+            <div class="modal-header">
+                <h2>Edit Post</h2>
+                <span class="close-btn" id="closeEditBtn">&times;</span>
+            </div>
+            <textarea id="editPostText" placeholder="What's on your mind?" rows="5"></textarea>
+            
+            <div class="media-options">
+                <label class="media-upload-label">
+                    <i class="fas fa-image"></i> Change Photo/Video
+                    <input type="file" id="editMediaFile" accept="image/*,video/*" style="display: none;">
+                </label>
+                <button id="editAddUrlBtn"><i class="fas fa-link"></i> Change URL</button>
+            </div>
+            
+            <div id="editUrlInputContainer" style="display: none;">
+                <input type="text" id="editMediaUrl" placeholder="Paste image or video URL">
+            </div>
+            
+            <div class="file-preview" id="editFilePreview"></div>
+            
+            <div class="upload-progress" id="editUploadProgress">
+                <div class="upload-progress-bar" id="editUploadProgressBar"></div>
+            </div>
+            
+            <button class="post-submit-btn" id="editPostSubmitBtn">Update Post</button>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div class="modal confirmation-modal" id="deleteModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Delete Post</h2>
+                <span class="close-btn" id="closeDeleteBtn">&times;</span>
+            </div>
+            <p>Are you sure you want to delete this post? This action cannot be undone.</p>
+            <div class="confirmation-buttons">
+                <button class="confirm-btn cancel-delete" id="cancelDeleteBtn">Cancel</button>
+                <button class="confirm-btn confirm-delete" id="confirmDeleteBtn">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Posting Animation -->
+    <div class="posting-animation" id="postingAnimation">
+        <div class="posting-content">
+            <div class="loader-spinner"></div>
+            <p>Creating your post...</p>
+        </div>
+    </div>
+
+    <!-- Post Feed Container -->
+    <div class="post-feed-container" id="postFeed">
+        <!-- Posts will be dynamically added here -->
+    </div>
+
+    <!-- Reactors Modal -->
+    <div class="modal" id="reactorsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>People who reacted</h2>
+                <span class="close-reactors-btn">&times;</span>
+            </div>
+            <ul id="reactorsList">
+                <!-- Reactors will be added here -->
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const createPostBtn = document.getElementById('createPostBtn');
+        const postModal = document.getElementById('postModal');
+        const editModal = document.getElementById('editModal');
+        const deleteModal = document.getElementById('deleteModal');
+        const closeBtn = document.querySelector('.close-btn');
+        const closeEditBtn = document.getElementById('closeEditBtn');
+        const closeDeleteBtn = document.getElementById('closeDeleteBtn');
+        const postSubmitBtn = document.getElementById('postSubmitBtn');
+        const editPostSubmitBtn = document.getElementById('editPostSubmitBtn');
+        const cancelDeleteBtn = document.getElementById('cancelDeleteBtn');
+        const confirmDeleteBtn = document.getElementById('confirmDeleteBtn');
+        const postText = document.getElementById('postText');
+        const editPostText = document.getElementById('editPostText');
+        const mediaFile = document.getElementById('mediaFile');
+        const editMediaFile = document.getElementById('editMediaFile');
+        const addUrlBtn = document.getElementById('addUrlBtn');
+        const editAddUrlBtn = document.getElementById('editAddUrlBtn');
+        const urlInputContainer = document.getElementById('urlInputContainer');
+        const editUrlInputContainer = document.getElementById('editUrlInputContainer');
+        const mediaUrl = document.getElementById('mediaUrl');
+        const editMediaUrl = document.getElementById('editMediaUrl');
+        const postFeed = document.getElementById('postFeed');
+        const filePreview = document.getElementById('filePreview');
+        const editFilePreview = document.getElementById('editFilePreview');
+        const uploadProgress = document.getElementById('uploadProgress');
+        const editUploadProgress = document.getElementById('editUploadProgress');
+        const uploadProgressBar = document.getElementById('uploadProgressBar');
+        const editUploadProgressBar = document.getElementById('editUploadProgressBar');
+        const postingAnimation = document.getElementById('postingAnimation');
+        const reactorsModal = document.getElementById('reactorsModal');
+        const closeReactorsBtn = document.querySelector('.close-reactors-btn');
+        const reactorsList = document.getElementById('reactorsList');
+
+        // Sample user data
+        const currentUser = {
+            name: "You",
+            avatar: "👤"
+        };
+
+        // Post data storage
+        let posts = JSON.parse(localStorage.getItem('posts')) || [];
+        let selectedFile = null;
+        let selectedMediaUrl = '';
+        let editSelectedFile = null;
+        let editSelectedMediaUrl = '';
+        let currentEditPostId = null;
+        let currentDeletePostId = null;
+
+        // Event Listeners
+        createPostBtn.addEventListener('click', openModal);
+        closeBtn.addEventListener('click', closeModal);
+        closeEditBtn.addEventListener('click', () => closeEditModal());
+        closeDeleteBtn.addEventListener('click', () => closeDeleteModal());
+        cancelDeleteBtn.addEventListener('click', () => closeDeleteModal());
+        closeReactorsBtn.addEventListener('click', () => reactorsModal.style.display = 'none');
+        postSubmitBtn.addEventListener('click', createPost);
+        editPostSubmitBtn.addEventListener('click', updatePost);
+        confirmDeleteBtn.addEventListener('click', deletePost);
+        addUrlBtn.addEventListener('click', toggleUrlInput);
+        editAddUrlBtn.addEventListener('click', toggleEditUrlInput);
+        mediaFile.addEventListener('change', handleFileSelect);
+        editMediaFile.addEventListener('change', handleEditFileSelect);
+        mediaUrl.addEventListener('input', handleUrlInput);
+        editMediaUrl.addEventListener('input', handleEditUrlInput);
+
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === postModal) closeModal();
+            if (e.target === editModal) closeEditModal();
+            if (e.target === deleteModal) closeDeleteModal();
+            if (e.target === reactorsModal) reactorsModal.style.display = 'none';
+            
+            // Close dropdown menus when clicking outside
+            document.querySelectorAll('.menu-dropdown.show').forEach(dropdown => {
+                if (!dropdown.contains(e.target) && !e.target.closest('.menu-toggle')) {
+                    dropdown.classList.remove('show');
+                }
+            });
+        });
+
+        // Initialize the feed
+        renderPosts();
+
+        // Functions
+        function openModal() {
+            postModal.style.display = 'block';
+            // Trigger animation after a small delay
+            setTimeout(() => {
+                postModal.classList.add('show');
+            }, 10);
+        }
+
+        function closeModal() {
+            postModal.classList.remove('show');
+            // Wait for animation to complete before hiding
+            setTimeout(() => {
+                postModal.style.display = 'none';
+                resetForm();
+            }, 300);
+        }
+
+        function openEditModal(postId) {
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+            
+            currentEditPostId = postId;
+            editPostText.value = post.text || '';
+            
+            // Handle media in edit form
+            if (post.media) {
+                if (post.media.url) {
+                    editSelectedMediaUrl = post.media.url;
+                    editMediaUrl.value = post.media.url;
+                    editUrlInputContainer.style.display = 'block';
+                }
+                // For file objects, we can't repopulate the file input for security reasons
+            }
+            
+            editModal.style.display = 'block';
+            setTimeout(() => {
+                editModal.classList.add('show');
+            }, 10);
+        }
+
+        function closeEditModal() {
+            editModal.classList.remove('show');
+            setTimeout(() => {
+                editModal.style.display = 'none';
+                resetEditForm();
+            }, 300);
+        }
+
+        function openDeleteModal(postId) {
+            currentDeletePostId = postId;
+            deleteModal.style.display = 'block';
+            setTimeout(() => {
+                deleteModal.classList.add('show');
+            }, 10);
+        }
+
+        function closeDeleteModal() {
+            deleteModal.classList.remove('show');
+            setTimeout(() => {
+                deleteModal.style.display = 'none';
+                currentDeletePostId = null;
+            }, 300);
+        }
+
+        function resetForm() {
+            postText.value = '';
+            mediaFile.value = '';
+            mediaUrl.value = '';
+            urlInputContainer.style.display = 'none';
+            filePreview.style.display = 'none';
+            uploadProgress.style.display = 'none';
+            selectedFile = null;
+            selectedMediaUrl = '';
+        }
+
+        function resetEditForm() {
+            editPostText.value = '';
+            editMediaFile.value = '';
+            editMediaUrl.value = '';
+            editUrlInputContainer.style.display = 'none';
+            editFilePreview.style.display = 'none';
+            editUploadProgress.style.display = 'none';
+            editSelectedFile = null;
+            editSelectedMediaUrl = '';
+            currentEditPostId = null;
+        }
+
+        function toggleUrlInput() {
+            const isVisible = urlInputContainer.style.display === 'block';
+            urlInputContainer.style.display = isVisible ? 'none' : 'block';
+            if (!isVisible) {
+                mediaUrl.focus();
+            }
+        }
+
+        function toggleEditUrlInput() {
+            const isVisible = editUrlInputContainer.style.display === 'block';
+            editUrlInputContainer.style.display = isVisible ? 'none' : 'block';
+            if (!isVisible) {
+                editMediaUrl.focus();
+            }
+        }
+
+        function handleFileSelect(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            selectedFile = file;
+            selectedMediaUrl = '';
+            mediaUrl.value = '';
+            urlInputContainer.style.display = 'none';
+
+            showFilePreview(file, filePreview);
+        }
+
+        function handleEditFileSelect(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            editSelectedFile = file;
+            editSelectedMediaUrl = '';
+            editMediaUrl.value = '';
+            editUrlInputContainer.style.display = 'none';
+
+            showFilePreview(file, editFilePreview);
+        }
+
+        function handleUrlInput() {
+            selectedMediaUrl = mediaUrl.value;
+            selectedFile = null;
+            mediaFile.value = '';
+            filePreview.style.display = 'none';
+        }
+
+        function handleEditUrlInput() {
+            editSelectedMediaUrl = editMediaUrl.value;
+            editSelectedFile = null;
+            editMediaFile.value = '';
+            editFilePreview.style.display = 'none';
+        }
+
+        function showFilePreview(file, previewContainer) {
+            previewContainer.innerHTML = '';
+            previewContainer.style.display = 'block';
+
+            const fileInfo = document.createElement('div');
+            fileInfo.className = 'file-info';
+
+            const fileIcon = document.createElement('div');
+            fileIcon.className = 'file-icon';
+            
+            const fileDetails = document.createElement('div');
+            fileDetails.className = 'file-details';
+            
+            const fileName = document.createElement('div');
+            fileName.className = 'file-name';
+            fileName.textContent = file.name;
+            
+            const fileSize = document.createElement('div');
+            fileSize.className = 'file-size';
+            fileSize.textContent = formatFileSize(file.size);
+            
+            const removeBtn = document.createElement('button');
+            removeBtn.className = 'remove-file';
+            removeBtn.innerHTML = '<i class="fas fa-times"></i>';
+            removeBtn.addEventListener('click', () => {
+                if (previewContainer === filePreview) {
+                    selectedFile = null;
+                    mediaFile.value = '';
+                } else {
+                    editSelectedFile = null;
+                    editMediaFile.value = '';
+                }
+                previewContainer.style.display = 'none';
+            });
+
+            // Determine file type and show appropriate icon/preview
+            if (file.type.startsWith('image/')) {
+                fileIcon.innerHTML = '<i class="fas fa-image"></i>';
+                
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    previewContainer.insertBefore(img, fileInfo);
+                };
+                reader.readAsDataURL(file);
+            } else if (file.type.startsWith('video/')) {
+                fileIcon.innerHTML = '<i class="fas fa-video"></i>';
+                
+                const video = document.createElement('video');
+                video.controls = true;
+                video.src = URL.createObjectURL(file);
+                previewContainer.insertBefore(video, fileInfo);
+            } else {
+                fileIcon.innerHTML = '<i class="fas fa-file"></i>';
+            }
+
+            fileDetails.appendChild(fileName);
+            fileDetails.appendChild(fileSize);
+            fileInfo.appendChild(fileIcon);
+            fileInfo.appendChild(fileDetails);
+            fileInfo.appendChild(removeBtn);
+            previewContainer.appendChild(fileInfo);
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        function createPost() {
+            const text = postText.value.trim();
+            if (!text && !selectedFile && !selectedMediaUrl) {
+                alert('Please add some content to your post');
+                return;
+            }
+
+            // Disable button and show posting animation
+            postSubmitBtn.disabled = true;
+            postingAnimation.classList.add('show');
+
+            // Simulate upload process for large files
+            if (selectedFile) {
+                uploadProgress.style.display = 'block';
+                simulateUpload(selectedFile, () => {
+                    // After "upload" completes, create the post
+                    addPostToFeed(text, selectedFile, selectedMediaUrl);
+                });
+            } else {
+                // If no file to upload, just create the post after a short delay
+                setTimeout(() => {
+                    addPostToFeed(text, selectedFile, selectedMediaUrl);
+                }, 1000);
+            }
+        }
+
+        function updatePost() {
+            const text = editPostText.value.trim();
+            if (!text && !editSelectedFile && !editSelectedMediaUrl) {
+                alert('Please add some content to your post');
+                return;
+            }
+
+            const postIndex = posts.findIndex(p => p.id === currentEditPostId);
+            if (postIndex === -1) return;
+
+            // Update post text
+            posts[postIndex].text = text;
+
+            // Update media if changed
+            if (editSelectedFile) {
+                posts[postIndex].media = {
+                    type: editSelectedFile.type.startsWith('image/') ? 'image' : 'video',
+                    file: editSelectedFile,
+                    url: URL.createObjectURL(editSelectedFile)
+                };
+            } else if (editSelectedMediaUrl) {
+                posts[postIndex].media = {
+                    type: editSelectedMediaUrl.match(/\.(mp4|webm|ogg)$/i) ? 'video' : 'image',
+                    url: editSelectedMediaUrl
+                };
+            } else if (!editSelectedFile && !editSelectedMediaUrl && posts[postIndex].media) {
+                // If media was removed, clear it
+                posts[postIndex].media = null;
+            }
+
+            // Update timestamp
+            posts[postIndex].timestamp = new Date().toLocaleString();
+
+            // Save to localStorage and re-render
+            localStorage.setItem('posts', JSON.stringify(posts));
+            renderPosts();
+            closeEditModal();
+        }
+
+        function deletePost() {
+            if (!currentDeletePostId) return;
+
+            posts = posts.filter(p => p.id !== currentDeletePostId);
+            localStorage.setItem('posts', JSON.stringify(posts));
+            renderPosts();
+            closeDeleteModal();
+        }
+
+        function simulateUpload(file, callback) {
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 10;
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(interval);
+                    uploadProgressBar.style.width = '100%';
+                    setTimeout(callback, 500);
+                } else {
+                    uploadProgressBar.style.width = progress + '%';
+                }
+            }, 200);
+        }
+
+        function addPostToFeed(text, file, mediaUrl) {
+            const newPost = {
+                id: Date.now(),
+                user: currentUser,
+                text: text,
+                timestamp: new Date().toLocaleString(),
+                reactions: {
+                    like: [],
+                    love: [],
+                    dislike: []
+                },
+                comments: []
+            };
+
+            // Handle media
+            if (file) {
+                newPost.media = {
+                    type: file.type.startsWith('image/') ? 'image' : 'video',
+                    file: file,
+                    url: URL.createObjectURL(file)
+                };
+            } else if (mediaUrl) {
+                newPost.media = {
+                    type: mediaUrl.match(/\.(mp4|webm|ogg)$/i) ? 'video' : 'image',
+                    url: mediaUrl
+                };
+            }
+
+            // Add to posts array and save to localStorage
+            posts.unshift(newPost);
+            localStorage.setItem('posts', JSON.stringify(posts));
+
+            // Hide animation and reset form
+            postingAnimation.classList.remove('show');
+            closeModal();
+            
+            // Re-enable button
+            postSubmitBtn.disabled = false;
+            uploadProgress.style.display = 'none';
+            uploadProgressBar.style.width = '0%';
+
+            // Re-render posts
+            renderPosts();
+        }
+
+        function renderPosts() {
+            postFeed.innerHTML = '';
+            
+            if (posts.length === 0) {
+                postFeed.innerHTML = '<div class="user-post" style="text-align: center; padding: 40px; opacity: 1; transform: none;">No posts yet. Create the first one!</div>';
+                return;
+            }
+            
+            posts.forEach((post, index) => {
+                const postElement = createPostElement(post, index);
+                postFeed.appendChild(postElement);
+            });
+        }
+
+        function createPostElement(post, index) {
+            const postDiv = document.createElement('div');
+            postDiv.className = 'user-post';
+            postDiv.style.animationDelay = `${index * 0.1}s`;
+
+            // Post header with menu button
+            const postHeader = document.createElement('div');
+            postHeader.className = 'post-header';
+            postHeader.innerHTML = `
+                <span>${post.user.avatar} ${post.user.name}</span>
+                <div class="post-menu">
+                    <button class="menu-toggle">
+                        <i class="fas fa-ellipsis-h"></i>
+                    </button>
+                    <div class="menu-dropdown">
+                        <button class="menu-item edit-btn" data-post-id="${post.id}">
+                            <i class="fas fa-edit"></i> Edit
+                        </button>
+                        <button class="menu-item delete-btn" data-post-id="${post.id}">
+                            <i class="fas fa-trash"></i> Delete
+                        </button>
+                    </div>
+                </div>
+                <span style="font-size: 12px; font-weight: normal; color: #606770;">${post.timestamp}</span>
+            `;
+            postDiv.appendChild(postHeader);
+
+            // Post body
+            const postBody = document.createElement('div');
+            postBody.className = 'post-body';
+            
+            if (post.text) {
+                const textPara = document.createElement('p');
+                textPara.textContent = post.text;
+                postBody.appendChild(textPara);
+            }
+            
+            if (post.media) {
+                if (post.media.type === 'image') {
+                    const img = document.createElement('img');
+                    img.src = post.media.url;
+                    img.alt = 'Post image';
+                    postBody.appendChild(img);
+                } else if (post.media.type === 'video') {
+                    const video = document.createElement('video');
+                    video.controls = true;
+                    video.src = post.media.url;
+                    video.style.width = '100%';
+                    postBody.appendChild(video);
+                }
+            }
+            
+            postDiv.appendChild(postBody);
+
+            // Reaction bar
+            const reactionBar = document.createElement('div');
+            reactionBar.className = 'reaction-bar';
+            
+            const reactions = [
+                { type: 'like', icon: 'fa-thumbs-up', text: 'Like' },
+                { type: 'love', icon: 'fa-heart', text: 'Love' },
+                { type: 'dislike', icon: 'fa-thumbs-down', text: 'Dislike' }
+            ];
+            
+            reactions.forEach(reaction => {
+                const btn = document.createElement('button');
+                btn.className = `reaction-btn ${post.reactions[reaction.type].includes(currentUser.name) ? 'active' : ''}`;
+                btn.setAttribute('data-reaction', reaction.type);
+                btn.innerHTML = `<i class="fas ${reaction.icon}"></i> ${reaction.text}`;
+                
+                btn.addEventListener('click', () => toggleReaction(post.id, reaction.type));
+                reactionBar.appendChild(btn);
+            });
+            
+            postDiv.appendChild(reactionBar);
+
+            // Post info (reaction count and comments)
+            const postInfo = document.createElement('div');
+            postInfo.className = 'post-info';
+            
+            const totalReactions = Object.values(post.reactions).reduce((sum, arr) => sum + arr.length, 0);
+            if (totalReactions > 0) {
+                const reactorsBtn = document.createElement('button');
+                reactorsBtn.className = 'link-btn';
+                reactorsBtn.textContent = `${totalReactions} ${totalReactions === 1 ? 'reaction' : 'reactions'}`;
+                reactorsBtn.addEventListener('click', () => showReactors(post.id));
+                postInfo.appendChild(reactorsBtn);
+            }
+            
+            if (post.comments.length > 0) {
+                if (totalReactions > 0) postInfo.appendChild(document.createTextNode(' • '));
+                const commentsBtn = document.createElement('button');
+                commentsBtn.className = 'link-btn';
+                commentsBtn.textContent = `${post.comments.length} ${post.comments.length === 1 ? 'comment' : 'comments'}`;
+                commentsBtn.addEventListener('click', () => toggleComments(postDiv, post.id));
+                postInfo.appendChild(commentsBtn);
+            }
+            
+            postDiv.appendChild(postInfo);
+
+            // Comment section
+            const commentSection = document.createElement('div');
+            commentSection.className = 'comment-section';
+            
+            const commentInputArea = document.createElement('div');
+            commentInputArea.className = 'comment-input-area';
+            commentInputArea.innerHTML = `
+                <textarea placeholder="Write a comment..." rows="1"></textarea>
+                <button class="comment-submit-btn">Post</button>
+            `;
+            
+            const commentSubmitBtn = commentInputArea.querySelector('.comment-submit-btn');
+            const commentTextarea = commentInputArea.querySelector('textarea');
+            
+            commentSubmitBtn.addEventListener('click', () => {
+                const commentText = commentTextarea.value.trim();
+                if (commentText) {
+                    addComment(post.id, commentText);
+                    commentTextarea.value = '';
+                    // Re-render to show new comment
+                    renderPosts();
+                }
+            });
+            
+            commentSection.appendChild(commentInputArea);
+            
+            const commentsContainer = document.createElement('div');
+            commentsContainer.className = 'comments-container';
+            post.comments.forEach(comment => {
+                const commentDiv = document.createElement('div');
+                commentDiv.className = 'comment';
+                commentDiv.innerHTML = `<strong>${comment.user}:</strong> ${comment.text}`;
+                commentsContainer.appendChild(commentDiv);
+            });
+            
+            commentSection.appendChild(commentsContainer);
+            postDiv.appendChild(commentSection);
+            
+            // Initially hide comments
+            commentSection.style.display = 'none';
+
+            // Add event listeners for menu buttons
+            const menuToggle = postHeader.querySelector('.menu-toggle');
+            const menuDropdown = postHeader.querySelector('.menu-dropdown');
+            const editBtn = postHeader.querySelector('.edit-btn');
+            const deleteBtn = postHeader.querySelector('.delete-btn');
+
+            menuToggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                // Close all other dropdowns
+                document.querySelectorAll('.menu-dropdown.show').forEach(dropdown => {
+                    if (dropdown !== menuDropdown) {
+                        dropdown.classList.remove('show');
+                    }
+                });
+                menuDropdown.classList.toggle('show');
+            });
+
+            editBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const postId = parseInt(e.target.closest('.edit-btn').getAttribute('data-post-id'));
+                openEditModal(postId);
+                menuDropdown.classList.remove('show');
+            });
+
+            deleteBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const postId = parseInt(e.target.closest('.delete-btn').getAttribute('data-post-id'));
+                openDeleteModal(postId);
+                menuDropdown.classList.remove('show');
+            });
+
+            return postDiv;
+        }
+
+        function toggleReaction(postId, reactionType) {
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+            
+            const userIndex = post.reactions[reactionType].indexOf(currentUser.name);
+            
+            // Remove user from all reactions first
+            Object.keys(post.reactions).forEach(type => {
+                const index = post.reactions[type].indexOf(currentUser.name);
+                if (index !== -1) {
+                    post.reactions[type].splice(index, 1);
+                }
+            });
+            
+            // If user wasn't already reacting with this type, add them
+            if (userIndex === -1) {
+                post.reactions[reactionType].push(currentUser.name);
+            }
+            
+            // Save to localStorage and re-render
+            localStorage.setItem('posts', JSON.stringify(posts));
+            renderPosts();
+        }
+
+        function showReactors(postId) {
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+            
+            reactorsList.innerHTML = '';
+            
+            // Combine all reactors
+            const allReactors = [];
+            Object.keys(post.reactions).forEach(type => {
+                post.reactions[type].forEach(reactor => {
+                    allReactors.push({ name: reactor, type: type });
+                });
+            });
+            
+            if (allReactors.length === 0) {
+                reactorsList.innerHTML = '<li>No reactions yet</li>';
+            } else {
+                allReactors.forEach(reactor => {
+                    const li = document.createElement('li');
+                    li.innerHTML = `
+                        <span>${reactor.name}</span>
+                        <span style="float: right; color: ${
+                            reactor.type === 'like' ? '#1877f2' : 
+                            reactor.type === 'love' ? '#f3425f' : '#606770'
+                        };">
+                            <i class="fas fa-${reactor.type === 'like' ? 'thumbs-up' : reactor.type === 'love' ? 'heart' : 'thumbs-down'}"></i>
+                        </span>
+                    `;
+                    reactorsList.appendChild(li);
+                });
+            }
+            
+            reactorsModal.style.display = 'block';
+        }
+
+        function toggleComments(postElement, postId) {
+            const commentSection = postElement.querySelector('.comment-section');
+            if (commentSection.style.display === 'none') {
+                commentSection.style.display = 'block';
+            } else {
+                commentSection.style.display = 'none';
+            }
+        }
+
+        function addComment(postId, text) {
+            const post = posts.find(p => p.id === postId);
+            if (!post) return;
+            
+            post.comments.push({
+                user: currentUser.name,
+                text: text,
+                timestamp: new Date().toLocaleString()
+            });
+            
+            localStorage.setItem('posts', JSON.stringify(posts));
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+  <main>
+
+    <!-- About us section -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">Welcome to Beder</h2>
+        <p>
+          At Beder International Schools, we believe education is a lifelong journey. Our diverse,
+          inclusive community is united by the pursuit of excellence and the commitment to nurturing
+          every student’s unique potential.
+        </p>
+        <p>
+          From inquiry-based learning to real-world projects, we equip students with the skills and
+          mindset to thrive in an ever-changing world. Guided by experienced educators and supported
+          by cutting-edge resources, Beder students grow into compassionate leaders and critical thinkers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Academics section -->
+    <section id="academics" class="section" aria-labelledby="academics-title">
+      <div class="container">
+        <h2 id="academics-title">Academics</h2>
+
+        <div class="cards">
+          <!-- Card: Primary School -->
+          <article class="card">
+            <div class="card-icon">
+              <!-- Placeholder icon span populated via JS -->
+              <span class="icon-placeholder" data-icon="book" aria-hidden="true"></span>
+            </div>
+            <h3 class="card-title">Primary School</h3>
+            <p class="card-text">
+              A foundation built on curiosity and play, focusing on literacy, numeracy, and social-emotional growth
+              through engaging, student-centered learning.
+            </p>
+          </article>
+
+          <!-- Card: Secondary School -->
+          <article class="card">
+            <div class="card-icon">
+              <!-- Placeholder icon span populated via JS -->
+              <span class="icon-placeholder" data-icon="computer" aria-hidden="true"></span>
+            </div>
+            <h3 class="card-title">Secondary School</h3>
+            <p class="card-text">
+              Rigorous academics, interdisciplinary projects, and global perspectives to prepare students for higher education
+              and meaningful careers.
+            </p>
+          </article>
+
+          <!-- Card: STEM Programs -->
+          <article class="card">
+            <div class="card-icon">
+              <!-- Placeholder icon span populated via JS -->
+              <span class="icon-placeholder" data-icon="science" aria-hidden="true"></span>
+            </div>
+            <h3 class="card-title">STEM Programs</h3>
+            <p class="card-text">
+              Hands-on science, coding, robotics, and design thinking that empower learners to solve complex problems with creativity and precision.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions section -->
+    <section id="admissions" class="section" aria-labelledby="admissions-title">
+      <div class="container">
+        <h2 id="admissions-title">Admissions</h2>
+        <p>
+          We welcome applications from families seeking an engaging, international education. Explore our admissions
+          process, key dates, and scholarship opportunities. Our team is here to support you at every step.
+        </p>
+        <a class="btn btn-primary" href="#contact">Start Your Journey</a>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <h2 id="contact-title">Contact</h2>
+        <p>
+          Have questions or want to schedule a visit? Reach out to our admissions office and we’ll be glad to help.
+        </p>
+        <address class="contact-details">
+          <p><strong>Email:</strong> bederinternationalschools@gmail.com</p>
+          <p><strong>Phone:</strong> +252611235302</p>
+          <p><strong>Address:</strong> Mogadishu, Somalia</p>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with social links; icons injected by JavaScript -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">
+        © 2004 - <span id="year"></span> Beder International Schools. All rights reserved.
+      </p>
+
+      <ul class="social-links" aria-label="Social media">
+        <li>
+          <a href="https://www.facebook.com/share/1AFZxLKkyT/" target="_blank" rel="noopener noreferrer" aria-label="Beder on Facebook">
+            <span class="icon-placeholder" data-icon="facebook" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com/BEDR_INTSCHOOLS?t=uTeaxeASTPAQLRP8Hv1inA&s=09" target="_blank" rel="noopener noreferrer" aria-label="Beder on Twitter">
+            <span class="icon-placeholder" data-icon="twitter" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/beder_international_schools?utm_source=qr&igsh=MXBldHRkMGx0cmcyaA==" target="_blank" rel="noopener noreferrer" aria-label="Beder on Instagram">
+            <span class="icon-placeholder" data-icon="instagram" aria-hidden="true"></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="j.js"></script>
+  <script src="videopost.js"></script>
+  <script src="pst.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
